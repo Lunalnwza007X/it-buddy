@@ -12,7 +12,7 @@ window.CONFIG = {
 
   // แก้ตรงนี้  ที่อยู่ Worker ของคุณ  ห้ามใส่ทับปิดท้าย
   // หน้าตาแบบนี้  https://ชื่อworker.ชื่อบัญชี.workers.dev
-  WORKER_URL: "ใส่ที่อยู่ Worker ตรงนี้",
+  WORKER_URL: "https://it-buddy-ai.senpailove555.workers.dev",,
 
   // ไม่ต้องใส่  เว้นว่างไว้  เพราะกุญแจอยู่ที่ Worker แล้ว
   KEY: "",
